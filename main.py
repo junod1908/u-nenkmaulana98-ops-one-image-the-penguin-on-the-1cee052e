@@ -1,5 +1,5 @@
-# Heaving the Light Home
-"""Heaving the Light Home: copy the entry image to /output/entry.png."""
+# Tucking In the Sea
+"""Tucking In the Sea: copy the entry image to /output/entry.png."""
 
 import os
 import shutil
